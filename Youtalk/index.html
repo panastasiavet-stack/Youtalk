@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Блог YouTalk о психотерапии, самопомощи, отношениях и личных границах.">
+    <title>YouTalk – Блог</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header">
+    <div class="header__container container">
+        <a class="header__logo" href="index.html" aria-label="YouTalk – на главную">
+            <img class="header__logo-image" src="icons/logo.svg" width="51" height="36">
+        </a>
+
+        <nav class="header__nav nav" aria-label="Основная навигация">
+            <ul class="nav__list">
+                <li class="nav__item"><a class="nav__link" href="#">О нас</a></li>
+                <li class="nav__item"><a class="nav__link" href="#">Тарифы</a></li>
+                <li class="nav__item"><a class="nav__link" href="#">Для бизнеса</a></li>
+                <li class="nav__item"><a class="nav__link" href="#">Психологам</a></li>
+                <li class="nav__item"><a class="nav__link" href="#">Сертификат</a></li>
+                <li class="nav__item nav__item--with-arrow"><a class="nav__link" href="#">Материалы</a></li>
+                <li class="nav__item"><a class="nav__link" href="#">FAQ</a></li>
+            </ul>
+        </nav>
+
+        <button class="header__button button button--light" type="button">Подобрать психолога</button>
+        <button class="header__burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+            <span class="header__burger-line"></span>
+        </button>
+    </div>
+</header>
+
+<main class="main">
+    <section class="blog container" aria-labelledby="blog-title">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <ol class="breadcrumbs__list">
+                <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li>
+                <li class="breadcrumbs__item" aria-current="page">Блог</li>
+            </ol>
+        </nav>
+
+        <h1 class="blog__title title" id="blog-title">Блог</h1>
+
+        <div class="blog__filters filters" aria-label="Темы статей">
+            <button class="filters__button" type="button"><span aria-hidden="true">🙂</span> Все</button>
+            <button class="filters__button" type="button">Самооценка и самопринятие</button>
+            <button class="filters__button filters__button--active" type="button"><img src="icons/unicorn.svg" aria-hidden="true"> Self</button>
+            <button class="filters__button" type="button">Чувства и эмоции</button>
+            <button class="filters__button" type="button">Тревога</button>
+            <button class="filters__button" type="button">Упражнения</button>
+            <button class="filters__button" type="button">Психология питания</button>
+            <button class="filters__button" type="button">Насилие</button>
+            <button class="filters__button" type="button">Личное здоровье</button>
+        </div>
+
+        <div class="blog__grid">
+            <article class="card card--large">
+                <a class="card__link" href="article.html" aria-label="Читать статью Эмоциональное выгорание – стадии и симптомы, методы восстановления и профилактики">
+                    <div class="card__image-wrap">
+                        <img class="card__image" src="images/card-eggs.png">
+                        <div class="card__badges">
+                            <span class="tag"><img src="icons/unicorn.svg" aria-hidden="true"> Самооценка и самопринятие</span>
+                            <span class="tag"><img src="icons/unicorn.svg" aria-hidden="true"> Self</span>
+                        </div>
+                    </div>
+                    <div class="card__body">
+                        <h2 class="card__title">Эмоциональное выгорание – стадии и симптомы, методы восстановления и профилактики</h2>
+                        <p class="card__author">Автор: Лиза Файнтух</p>
+                        <p class="card__text">Изначально термин «эмоциональное профессиональное сфере и относился...</p>
+                        <time class="card__date" datetime="2021-08-21">21.08.2021</time>
+                    </div>
+                </a>
+            </article>
+
+            <article class="card card--large">
+                <a class="card__link" href="article.html" aria-label="Читать статью Как не утонуть в тревоге и управлять своими страхами">
+                    <div class="card__image-wrap">
+                        <img class="card__image" src="images/card-run.png">
+                        <div class="card__badges">
+                            <span class="tag"><img src="icons/unicorn.svg" aria-hidden="true"> Self</span>
+                        </div>
+                    </div>
+                    <div class="card__body">
+                        <h2 class="card__title">Как не утонуть в тревоге и управлять своими страхами</h2>
+                        <p class="card__author">Автор: Екатерина Бельтюкова</p>
+                        <p class="card__text">Один из самых важных навыков, которые может дать работа с психотерапевтом - умение в разных ситуациях по-разному обходиться ...</p>
+                        <time class="card__date" datetime="2021-08-11">11.08.2021</time>
+                    </div>
+                </a>
+            </article>
+
+            <article class="card">
+                <a class="card__link" href="article.html">
+                    <div class="card__image-wrap">
+                        <img class="card__image" src="images/card-bed.png">
+                        <div class="card__badges">
+                            <span class="tag"><img src="icons/unicorn.svg" aria-hidden="true"> Самооценка и самопринятие</span>
+                            <span class="tag"><img src="icons/unicorn.svg" aria-hidden="true"> Психология питания</span>
+                        </div>
+                    </div>
+                    <div class="card__body">
+                        <h2 class="card__title">Эмоциональное выгорание – стадии и симптомы, методы восстановления и профилактики</h2>
+                        <p class="card__author">Автор: Лиза Файнтух</p>
+                        <p class="card__text">Изначально термин «эмоциональное профессиональное сфере и относился...</p>
+                        <time class="card__date" datetime="2021-08-21">21.08.2021</time>
+                    </div>
+                </a>
+            </article>
+
+            <article class="card">
+                <a class="card__link" href="article.html">
+                    <div class="card__image-wrap">
+                        <img class="card__image" src="images/card-water.png">
+                        <div class="card__badges">
+                            <span class="tag"><img src="icons/unicorn.svg" aria-hidden="true"> Self</span>
+                        </div>
+                    </div>
+                    <div class="card__body">
+                        <h2 class="card__title">Как не утонуть в тревоге и управлять своими страхами</h2>
+                        <p class="card__author">Автор: Екатерина Бельтюкова</p>
+                        <p class="card__text">Один из самых важных навыков, которые может дать работа с психотерапевтом – умение в разных ситуациях по-разному обходиться ...</p>
+                        <time class="card__date" datetime="2021-08-11">11.08.2021</time>
+                    </div>
+                </a>
+            </article>
